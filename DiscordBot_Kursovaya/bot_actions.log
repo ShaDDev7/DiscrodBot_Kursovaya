@@ -1,0 +1,1876 @@
+2026-05-12 22:49:32,951 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 22:49:32,951 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 22:50:47,402 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 22:50:47,402 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 22:50:49,027 - discord.client - INFO - logging in using static token
+2026-05-12 22:52:51,479 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 22:52:51,479 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 22:52:53,243 - discord.client - INFO - logging in using static token
+2026-05-12 22:52:55,024 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: efd659957d6173565db182e2ea2abb1c).
+2026-05-12 22:52:57,030 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-12 22:52:57,030 - discord_bot - INFO - 📡 AI будет работать в канале с ID: 1503837180634730607
+2026-05-12 22:55:25,610 - discord_bot - WARNING - 🗑️ Удалено сообщение от shaddev в #основной: ""
+2026-05-12 23:05:19,530 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-12 23:05:19,531 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `llama3.1-8b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-12 23:08:04,278 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 23:08:04,279 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 23:08:05,047 - discord.client - INFO - logging in using static token
+2026-05-12 23:08:07,756 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ec40471fdadc200a71b3180535604e7b).
+2026-05-12 23:08:09,762 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-12 23:08:09,762 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-12 23:08:23,741 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-12 23:08:23,742 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `llama3.1-8b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-12 23:13:04,011 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 23:13:04,011 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 23:13:04,774 - discord.client - INFO - logging in using static token
+2026-05-12 23:13:06,296 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: fbd0015c2fec9ef91bf7361fa78593fc).
+2026-05-12 23:13:08,305 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-12 23:13:08,310 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-12 23:13:16,243 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-12 23:13:16,244 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 401 - {'error': 'Invalid API key'}
+2026-05-12 23:22:20,724 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-12 23:22:20,725 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-12 23:22:21,284 - discord.client - INFO - logging in using static token
+2026-05-12 23:22:23,172 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 0a2440ea8fda660200e4754e43f0539c).
+2026-05-12 23:22:25,182 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-12 23:22:25,182 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-12 23:22:35,262 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-12 23:22:35,263 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `llama3.1-8b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 01:19:16,768 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 01:19:16,768 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 01:19:17,544 - discord.client - INFO - logging in using static token
+2026-05-13 01:19:19,026 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: e4ed3511bbce4a782f99bee828bca45c).
+2026-05-13 01:19:21,037 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 01:19:21,037 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 01:19:36,733 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-13 01:19:36,735 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `llama3.1-8b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 01:26:15,089 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 01:26:15,089 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 01:26:15,716 - discord.client - INFO - logging in using static token
+2026-05-13 01:26:17,084 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ad6f1038cc3660d40bf0a2b50a41befb).
+2026-05-13 01:26:19,091 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 01:26:19,091 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 01:26:30,340 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-13 01:26:30,341 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `qwen/qwen-3-30b-a3b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 01:31:26,745 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 01:31:26,745 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 01:31:27,923 - discord.client - INFO - logging in using static token
+2026-05-13 01:31:29,314 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 900e8b8cbc0da540b02ed74d85f48e16).
+2026-05-13 01:31:31,330 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 01:31:31,330 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 01:31:39,967 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-13 01:31:39,968 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `Qwen/Qwen3-30B-A3B` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 01:58:33,882 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 900e8b8cbc0da540b02ed74d85f48e16.
+2026-05-13 02:24:11,572 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 02:24:11,573 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 02:24:12,144 - discord.client - INFO - logging in using static token
+2026-05-13 02:24:13,594 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 42b067199260991e7733f69ec8882b0e).
+2026-05-13 02:24:15,610 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 02:24:15,611 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 02:24:22,118 - httpx - INFO - HTTP Request: POST https://api.deepinfra.com/v1/openai/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-13 02:24:22,118 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 401 - {'detail': 'User is not authorized to access this resource'}
+2026-05-13 02:25:09,559 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 02:25:09,560 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 02:25:10,148 - discord.client - INFO - logging in using static token
+2026-05-13 02:25:12,039 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 712e3d007aa0b5824ab71eefc066a453).
+2026-05-13 02:25:14,050 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 02:25:14,050 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 02:25:18,372 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-13 02:25:18,373 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `qwen/qwen3-coder-30b-a3b-instruct` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 02:25:40,812 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 02:25:40,812 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 02:25:41,545 - discord.client - INFO - logging in using static token
+2026-05-13 02:25:42,788 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b460d5b39d37577f6493f371b51f7284).
+2026-05-13 02:25:44,802 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 02:25:44,802 - discord_bot - INFO - ✅ AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 02:25:48,553 - httpx - INFO - HTTP Request: POST https://llmcod.ru/v1/chat/completions "HTTP/1.1 404 Not Found"
+2026-05-13 02:25:48,554 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 404 - {'error': {'message': 'The model `Qwen/Qwen3-30B-A3B-Instruct-2507` does not exist.', 'type': 'NotFoundError', 'param': 'model', 'code': 404}}
+2026-05-13 02:46:23,705 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 02:46:23,705 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 02:47:14,630 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 02:47:14,630 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 02:47:16,253 - discord.client - INFO - logging in using static token
+2026-05-13 02:47:17,497 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 603b490d5ff56fa78fe9141cca178a76).
+2026-05-13 02:47:19,503 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 02:47:19,503 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 02:47:26,412 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 02:47:27,865 - httpx - INFO - HTTP Request: POST https://api.deepinfra.com/v1/openai/chat/completions "HTTP/1.1 402 Payment Required"
+2026-05-13 02:47:27,866 - discord_bot - ERROR - ❌ Ошибка AI: Error code: 402 - {'detail': {'error': 'You need positive balance to do inference. Please add balance manually or setup top-up'}}
+2026-05-13 03:05:15,354 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:05:15,354 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:05:15,355 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:05:15,563 - discord_bot - ERROR - ❌ Ошибка загрузки модели: [WinError -1073741795] Windows Error 0xc000001d
+2026-05-13 03:05:15,570 - discord_bot - WARNING - ⚠️ Локальная модель не загружена! AI-функции не будут работать.
+2026-05-13 03:05:15,572 - discord.client - INFO - logging in using static token
+2026-05-13 03:05:17,643 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 452a13c58e3bb7451afa58d30e74777c).
+2026-05-13 03:05:19,665 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:05:19,665 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:11:06,657 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:11:06,657 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:11:08,290 - discord.client - INFO - logging in using static token
+2026-05-13 03:11:10,010 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2f84da552dc2f10e0e3c35d13fcd42aa).
+2026-05-13 03:11:12,028 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:11:12,029 - discord_bot - INFO - 📡 AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 03:11:12,030 - discord_bot - INFO - 🧠 Используется модель: deepseek-chat через DeepSeek API
+2026-05-13 03:11:26,229 - discord_bot - INFO - 🧠 AI обрабатывает запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:11:28,084 - httpx - INFO - HTTP Request: POST https://api.deepseek.com/v1/chat/completions "HTTP/1.1 402 Payment Required"
+2026-05-13 03:11:28,085 - discord_bot - ERROR - ❌ Ошибка DeepSeek API: Error code: 402 - {'error': {'message': 'Insufficient Balance', 'type': 'unknown_error', 'param': None, 'code': 'invalid_request_error'}}
+2026-05-13 03:14:34,400 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:14:34,401 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:15:14,315 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:15:14,315 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:15:15,918 - discord.client - INFO - logging in using static token
+2026-05-13 03:15:17,558 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 517b4e391b62f7ffa831268b382f9965).
+2026-05-13 03:15:19,564 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:15:19,564 - discord_bot - INFO - 📡 AI будет работать в канале с ID: 1503837180634730607
+2026-05-13 03:15:19,565 - discord_bot - INFO - 🧠 Используется модель: deepseek-chat через DeepSeek API
+2026-05-13 03:15:28,446 - discord_bot - INFO - 🧠 AI обрабатывает запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:15:29,617 - httpx - INFO - HTTP Request: POST https://api.freetheai.xyz/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-13 03:15:29,618 - discord_bot - ERROR - ❌ Ошибка DeepSeek API: Error code: 401 - {'error': {'message': 'invalid api key', 'type': 'invalid_api_key'}}
+2026-05-13 03:26:35,815 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:26:35,816 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:26:35,818 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:26:35,818 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:26:35,951 - discord_bot - ERROR - ❌ Ошибка загрузки модели: [WinError -1073741795] Windows Error 0xc000001d
+2026-05-13 03:26:35,957 - discord.client - INFO - logging in using static token
+2026-05-13 03:26:37,331 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b9ac873208776a4875dddb88a765958d).
+2026-05-13 03:26:39,354 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:26:39,355 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:27:58,741 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:27:58,742 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:27:58,743 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:27:58,743 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:28:00,600 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 03:28:00,602 - discord.client - INFO - logging in using static token
+2026-05-13 03:28:02,037 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 060aa20adf324d05c37e0d477534a69f).
+2026-05-13 03:28:04,045 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:28:04,046 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:28:11,987 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:28:11,988 - discord_bot - ERROR - ❌ Ошибка AI: LLM.generate() got an unexpected keyword argument 'max_new_tokens'. Did you mean 'last_n_tokens'?
+2026-05-13 03:29:15,162 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:29:15,162 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:29:15,164 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:29:15,164 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:29:16,941 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 03:29:16,943 - discord.client - INFO - logging in using static token
+2026-05-13 03:29:18,338 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a253add21f46b8beaae5a8cc8f85317b).
+2026-05-13 03:29:20,377 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:29:20,377 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:29:25,103 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:29:25,103 - discord_bot - ERROR - ❌ Ошибка AI: LLM.__call__() got an unexpected keyword argument 'max_length'
+2026-05-13 03:30:04,570 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:30:04,570 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:30:04,572 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:30:04,573 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:30:06,312 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 03:30:06,314 - discord.client - INFO - logging in using static token
+2026-05-13 03:30:07,610 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2770eccc41c4f73d1655bcba54c98156).
+2026-05-13 03:30:09,651 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:30:09,653 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:30:14,462 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:30:14,462 - discord_bot - ERROR - ❌ Ошибка AI: LLM.generate() got an unexpected keyword argument 'max_new_tokens'. Did you mean 'last_n_tokens'?
+2026-05-13 03:30:49,153 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:30:49,153 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:30:49,154 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:30:49,154 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:30:50,951 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 03:30:50,953 - discord.client - INFO - logging in using static token
+2026-05-13 03:30:52,613 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2c34c244c67c198c437dddfca7b9b323).
+2026-05-13 03:30:54,621 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:30:54,622 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:31:00,129 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:31:08,332 - discord_bot - INFO - 🤖 AI ответил shaddev
+2026-05-13 03:31:23,950 - discord_bot - INFO - 🧠 Запрос от shaddev: Ты наконец заработал! Как твои дела?...
+2026-05-13 03:31:30,514 - discord_bot - INFO - 🤖 AI ответил shaddev
+2026-05-13 03:31:48,635 - discord_bot - INFO - 🧠 Запрос от shaddev: Какие команды ты можешь делать?...
+2026-05-13 03:32:24,616 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\ilyae\desktop\DiscordBot_Kursovaya\bot.py", line 211, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\ilyae\desktop\DiscordBot_Kursovaya\bot.py", line 85, in on_message
+    ai_answer = llm(prompt, temperature=0.7)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 664, in __call__
+    return "".join(text)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 570, in _stream
+    for token in self.generate(
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 537, in generate
+    self.eval([token], batch_size=batch_size, threads=threads)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 403, in eval
+    status = self.ctransformers_llm_batch_eval(
+
+2026-05-13 03:32:27,031 - discord_bot - INFO - 🤖 AI ответил shaddev
+2026-05-13 03:32:38,669 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "Какие команды ты можешь делать?"
+2026-05-13 03:39:42,878 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:39:42,878 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:39:42,907 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\vikhr-llama-3.2-1b-instruct-q8_0.gguf
+2026-05-13 03:39:42,907 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:39:45,241 - discord_bot - ERROR - ❌ Ошибка загрузки модели: Failed to create LLM 'llama' from 'C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\vikhr-llama-3.2-1b-instruct-q8_0.gguf'.
+2026-05-13 03:39:45,243 - discord.client - INFO - logging in using static token
+2026-05-13 03:39:46,624 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: ab44540079640f1f9d3197d782fd9dbd).
+2026-05-13 03:39:48,634 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:39:48,634 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:39:57,197 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты тут? Дай знать, что ты работаешь!...
+2026-05-13 03:39:57,197 - discord_bot - ERROR - ❌ Ошибка AI: 'NoneType' object is not callable
+2026-05-13 03:41:55,765 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:41:55,765 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:41:55,766 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\vikhr-llama-3.2-1b-instruct-q8_0.gguf
+2026-05-13 03:41:55,766 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:41:57,527 - discord_bot - ERROR - ❌ Критическая ошибка загрузки модели: Failed to create LLM 'llama' from 'C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\vikhr-llama-3.2-1b-instruct-q8_0.gguf'.
+2026-05-13 03:41:57,528 - discord_bot - WARNING - ⚠️ Модель не загружена, AI не будет работать!
+2026-05-13 03:41:57,530 - discord.client - INFO - logging in using static token
+2026-05-13 03:41:59,066 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 583c802f505df1c0c2203e1e98ff1c0e).
+2026-05-13 03:42:01,087 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:42:01,088 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:44:30,235 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:44:30,235 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:44:30,236 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\vikhr-llama-3.2-1b-instruct-q8_0.gguf
+2026-05-13 03:44:30,236 - discord_bot - INFO - ⏳ Это может занять 30-60 секунд...
+2026-05-13 03:44:30,853 - discord_bot - ERROR - ❌ Критическая ошибка загрузки модели: [WinError -1073741795] Windows Error 0xc000001d
+2026-05-13 03:44:30,919 - discord_bot - WARNING - ⚠️ Модель не загружена, AI не будет работать!
+2026-05-13 03:44:30,921 - discord.client - INFO - logging in using static token
+2026-05-13 03:44:32,621 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: d5c3e3bf8989abcf4bda914f113164d2).
+2026-05-13 03:44:34,627 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 03:44:34,627 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 03:48:43,485 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:48:43,485 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:48:43,486 - discord_bot - ERROR - ❌ Файл модели не найден: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:48:43,487 - discord_bot - WARNING - ⚠️ Модель не загружена, AI не будет работать!
+2026-05-13 03:48:43,488 - discord.client - INFO - logging in using static token
+2026-05-13 03:50:20,730 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 03:50:20,730 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 03:50:20,731 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_Kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 03:50:20,731 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 03:50:22,761 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 03:50:23,246 - discord.client - INFO - logging in using static token
+2026-05-13 16:14:18,358 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 16:14:18,359 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 16:14:18,362 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 16:14:18,362 - discord_bot - INFO - ⏳ Это может занять 1-2 минуты...
+2026-05-13 16:14:22,164 - discord_bot - INFO - ✅ Локальная модель успешно загружена через ctransformers!
+2026-05-13 16:14:22,169 - discord.client - INFO - logging in using static token
+2026-05-13 16:14:24,008 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 98820e7eaa5434cce60b899dfdceabc8).
+2026-05-13 16:14:26,023 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 успешно запущен!
+2026-05-13 16:14:26,024 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 16:14:31,196 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет...
+2026-05-13 16:14:31,197 - discord_bot - ERROR - ❌ Ошибка AI: LLM.generate() got an unexpected keyword argument 'max_new_tokens'. Did you mean 'last_n_tokens'?
+2026-05-13 16:16:05,585 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 16:16:05,586 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 16:16:05,586 - discord_bot - INFO - 🧠 Загрузка TinyLlama из: C:\Users\ilyae\desktop\DiscordBot_kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 16:16:07,450 - discord_bot - INFO - ✅ TinyLlama успешно загружена!
+2026-05-13 16:16:07,453 - discord.client - INFO - logging in using static token
+2026-05-13 16:16:09,315 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2b56ef4e5c1f89cbb5bd8cd2fd247f21).
+2026-05-13 16:16:11,341 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-13 16:16:11,341 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 16:16:22,445 - discord_bot - INFO - 🧠 Запрос: привет...
+2026-05-13 16:16:22,445 - discord_bot - ERROR - ❌ Ошибка: LLM.__call__() got an unexpected keyword argument 'max_length'
+2026-05-13 16:16:31,110 - discord_bot - INFO - 🧠 Запрос: Братан, ты реаль...
+2026-05-13 16:16:31,110 - discord_bot - ERROR - ❌ Ошибка: LLM.__call__() got an unexpected keyword argument 'max_length'
+2026-05-13 16:18:00,230 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 16:18:00,230 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 16:18:00,231 - discord_bot - INFO - 🧠 Загрузка TinyLlama из: C:\Users\ilyae\desktop\DiscordBot_kursovaya\models\tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf
+2026-05-13 16:18:02,249 - discord_bot - INFO - ✅ TinyLlama успешно загружена!
+2026-05-13 16:18:02,251 - discord.client - INFO - logging in using static token
+2026-05-13 16:18:03,901 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a06e4beeced34a526568fe4c0f0e6751).
+2026-05-13 16:18:05,908 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-13 16:18:05,908 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 16:18:11,487 - discord_bot - INFO - 🧠 Запрос: привет...
+2026-05-13 16:19:01,633 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!mute <@284040775216529409>"
+2026-05-13 16:18:54,814 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\ilyae\desktop\DiscordBot_kursovaya\bot.py", line 217, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\ilyae\desktop\DiscordBot_kursovaya\bot.py", line 81, in on_message
+    ai_answer = llm(
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 664, in __call__
+    return "".join(text)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 570, in _stream
+    for token in self.generate(
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 537, in generate
+    self.eval([token], batch_size=batch_size, threads=threads)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 403, in eval
+    status = self.ctransformers_llm_batch_eval(
+
+2026-05-13 16:19:19,823 - discord_bot - INFO - 🧠 Запрос: Але?...
+2026-05-13 16:20:06,681 - discord_bot - INFO - 🧠 Запрос: !mute <@284040775216529409>...
+2026-05-13 16:20:57,148 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-13 16:20:57,149 - discord.client - ERROR - Attempting a reconnect in 1.55s
+Traceback (most recent call last):
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 731, in connect
+    await self.ws.poll_event()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\gateway.py", line 644, in poll_event
+    await self.received_message(msg.data)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\gateway.py", line 549, in received_message
+    await self.send_as_json(beat)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\gateway.py", line 681, in send_as_json
+    await self.send(utils._to_json(data))
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\gateway.py", line 677, in send
+    await self.socket.send_str(data)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiohttp\client_ws.py", line 245, in send_str
+    await self._writer.send_frame(
+        data.encode("utf-8"), WSMsgType.TEXT, compress=compress
+    )
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiohttp\_websocket\writer.py", line 83, in send_frame
+    self._write_websocket_frame(message, opcode, 0)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiohttp\_websocket\writer.py", line 151, in _write_websocket_frame
+    raise ClientConnectionResetError("Cannot write to closing transport")
+aiohttp.client_exceptions.ClientConnectionResetError: Cannot write to closing transport
+2026-05-13 16:20:57,428 - discord_bot - ERROR - ❌ Ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-13 16:21:25,050 - discord_bot - ERROR - ❌ Ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-13 16:21:33,907 - discord_bot - ERROR - ❌ Вторая ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-13 16:21:34,086 - discord_bot - ERROR - ❌ Вторая ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-13 16:21:34,195 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-13 16:21:40,056 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c28d912c42c4463d72ab0020d4cc705b).
+2026-05-13 16:21:42,061 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-13 16:21:42,061 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 16:22:04,542 - discord_bot - INFO - 🧠 Запрос: !unmute <@284040775216529409> потому что не заслуж...
+2026-05-13 16:22:25,954 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\ilyae\desktop\DiscordBot_kursovaya\bot.py", line 217, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 706, in run_until_complete
+    self.run_forever()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 677, in run_forever
+    self._run_once()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 2057, in _run_once
+    handle._run()
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\ilyae\desktop\DiscordBot_kursovaya\bot.py", line 81, in on_message
+    ai_answer = llm(
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 664, in __call__
+    return "".join(text)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 570, in _stream
+    for token in self.generate(
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 537, in generate
+    self.eval([token], batch_size=batch_size, threads=threads)
+  File "C:\Users\ilyae\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\ctransformers\llm.py", line 403, in eval
+    status = self.ctransformers_llm_batch_eval(
+
+2026-05-13 16:22:30,552 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-13 16:37:14,350 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 16:37:14,351 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 16:37:14,351 - discord_bot - INFO - 🧠 Загрузка Llama-3-8B из: C:\Users\ilyae\desktop\DiscordBot_kursovaya\models\saiga_llama3_8b.Q4_K_M.gguf
+2026-05-13 16:37:14,352 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты (зависит от компьютера)...
+2026-05-13 16:37:16,994 - discord_bot - ERROR - ❌ Ошибка загрузки модели: exception: access violation reading 0x00000192009F4678
+2026-05-13 16:37:16,996 - discord.client - INFO - logging in using static token
+2026-05-13 16:37:18,890 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b9b74d33eac81074e0508e6594365762).
+2026-05-13 16:37:27,053 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-13 16:37:42,521 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-13 16:41:19,223 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-13 16:41:19,223 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-13 16:41:19,226 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\ilyae\desktop\DiscordBot_kursovaya\models\saiga_llama3_8b.Q4_K_M.gguf
+2026-05-13 16:41:19,226 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты (зависит от компьютера)...
+2026-05-13 16:41:19,910 - discord_bot - ERROR - ❌ Ошибка загрузки модели: [WinError -1073741795] Windows Error 0xc000001d
+2026-05-13 16:41:19,917 - discord.client - INFO - logging in using static token
+2026-05-13 16:41:21,392 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 356c1819310a877bd98c761b8464a71f).
+2026-05-13 16:41:23,395 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-13 16:41:23,396 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-18 17:28:57,534 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-18 17:28:57,536 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-18 17:28:57,538 - discord_bot - ERROR - ❌ Файл модели не найден: C:\users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b.Q4_K_M.gguf
+2026-05-18 17:28:57,539 - discord_bot - INFO - 📥 Скачайте модель и положите в папку models/
+2026-05-18 17:28:57,539 - discord_bot - INFO - 🔗 https://huggingface.co/QuantFactory/saiga_llama3_8b-GGUF/resolve/main/saiga_llama3_8b.Q4_K_M.gguf
+2026-05-18 17:28:57,543 - discord.client - INFO - logging in using static token
+2026-05-18 17:28:59,122 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 7596f336dc85e14a115f90d6938b90be).
+2026-05-18 17:29:01,141 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-18 17:29:01,142 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-18 17:31:40,717 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-18 17:31:40,718 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-18 17:31:40,723 - discord_bot - INFO - 🧠 Загрузка модели из: C:\users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-18 17:31:40,724 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты (зависит от компьютера)...
+2026-05-18 17:31:56,071 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена через llama-cpp-python!
+2026-05-18 17:31:56,079 - discord.client - INFO - logging in using static token
+2026-05-18 17:31:58,430 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 4a1998290732e58c4ccb66921cdccb0a).
+2026-05-18 17:32:00,484 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-18 17:32:00,485 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-18 17:32:07,443 - discord_bot - INFO - 🧠 Запрос: Привет!...
+2026-05-18 17:32:16,456 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-18 17:32:38,984 - discord_bot - INFO - 🧠 Запрос: Насколько хорошо ты можешь поддерживать беседу?...
+2026-05-18 17:33:30,303 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:33:40,342 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 20 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:33:50,364 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 30 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:00,397 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 40 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:10,427 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 50 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:20,444 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 60 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:30,460 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 70 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:40,475 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 80 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 81, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:34:41,776 - discord.gateway - WARNING - Can't keep up, shard ID None websocket is 122.9s behind.
+2026-05-18 17:34:41,782 - discord.client - ERROR - Attempting a reconnect in 0.42s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 731, in connect
+    await self.ws.poll_event()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 644, in poll_event
+    await self.received_message(msg.data)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 549, in received_message
+    await self.send_as_json(beat)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 681, in send_as_json
+    await self.send(utils._to_json(data))
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 677, in send
+    await self.socket.send_str(data)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client_ws.py", line 245, in send_str
+    await self._writer.send_frame(
+        data.encode("utf-8"), WSMsgType.TEXT, compress=compress
+    )
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\_websocket\writer.py", line 83, in send_frame
+    self._write_websocket_frame(message, opcode, 0)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\_websocket\writer.py", line 151, in _write_websocket_frame
+    raise ClientConnectionResetError("Cannot write to closing transport")
+aiohttp.client_exceptions.ClientConnectionResetError: Cannot write to closing transport
+2026-05-18 17:34:41,800 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "Ты здесь?"
+2026-05-18 17:34:42,177 - discord_bot - INFO - 🧠 Запрос: Ты здесь?...
+2026-05-18 17:34:48,654 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-18 17:34:48,934 - discord_bot - ERROR - ❌ Ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-18 17:35:33,044 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 104, in on_message
+    response = llm(fallback_prompt, max_tokens=200)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:35:43,070 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 20 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 104, in on_message
+    response = llm(fallback_prompt, max_tokens=200)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:35:53,097 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 30 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 104, in on_message
+    response = llm(fallback_prompt, max_tokens=200)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:36:03,130 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 40 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 213, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 104, in on_message
+    response = llm(fallback_prompt, max_tokens=200)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-18 17:36:11,463 - discord.client - ERROR - Attempting a reconnect in 0.41s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 506, in wait_for
+    async with timeouts.timeout(timeout):
+               ~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\timeouts.py", line 116, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+2026-05-18 17:36:12,183 - discord.client - ERROR - Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 93, in on_message
+    await message.reply(ai_answer[:2000])
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    await message.reply(ai_answer[:2000])
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\users\user\desktop\DiscordBot_Kursovaya\bot.py", line 111, in on_message
+    await message.reply(f"Не удалось сгенерировать ответ. Ошибка: {str(e)[:50]}")
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-18 17:36:12,663 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-18 17:36:18,741 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 6aed5c4ee8d564f53ac445a11933f367).
+2026-05-18 17:36:20,763 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-18 17:36:20,764 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-19 12:11:36,382 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:11:36,383 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:11:36,384 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-19 12:11:36,385 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты (зависит от компьютера)...
+2026-05-19 12:11:52,584 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена через llama-cpp-python!
+2026-05-19 12:11:52,591 - discord.client - INFO - logging in using static token
+2026-05-19 12:13:30,833 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:13:30,833 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:13:30,835 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-19 12:13:30,835 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-19 12:13:44,421 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена через llama-cpp-python!
+2026-05-19 12:13:44,427 - discord.client - INFO - logging in using static token
+2026-05-19 12:23:01,106 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:23:01,107 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:23:01,111 - discord_bot - INFO - 🧠 Загрузка модели из: C:\users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-19 12:23:01,112 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-19 12:23:14,043 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена через llama-cpp-python!
+2026-05-19 12:23:14,050 - discord.client - INFO - logging in using static token
+2026-05-19 12:27:27,482 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:27:27,483 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:27:27,487 - discord_bot - INFO - 🧠 Загрузка модели из: C:\users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-19 12:27:27,488 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-19 12:27:40,648 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена через llama-cpp-python!
+2026-05-19 12:27:40,654 - discord.client - INFO - logging in using static token
+2026-05-19 12:30:16,975 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:30:16,976 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:30:16,984 - discord.client - INFO - logging in using static token
+2026-05-19 12:33:10,198 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:33:10,199 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:33:10,207 - discord.client - INFO - logging in using static token
+2026-05-19 12:33:59,929 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:33:59,930 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:33:59,938 - discord.client - INFO - logging in using static token
+2026-05-19 12:40:00,612 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:40:00,613 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:40:00,621 - discord.client - INFO - logging in using static token
+2026-05-19 12:40:31,341 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:40:31,342 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:40:31,349 - discord.client - INFO - logging in using static token
+2026-05-19 12:41:12,020 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:41:12,021 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:41:12,029 - discord.client - INFO - logging in using static token
+2026-05-19 12:42:29,336 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-19 12:42:29,337 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-19 12:42:29,345 - discord.client - INFO - logging in using static token
+2026-05-20 09:00:35,909 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-20 09:00:35,910 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-20 09:00:35,916 - discord.client - INFO - logging in using static token
+2026-05-23 18:11:46,998 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-23 18:11:46,999 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-23 18:11:47,003 - discord.client - INFO - logging in using static token
+2026-05-23 18:13:15,513 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 4d0058b5c58808757cee787a5b9e5bdf).
+2026-05-23 18:13:17,531 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 18:13:17,532 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 18:13:17,533 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-23 18:13:17,534 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-23 18:13:17,534 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-23 18:13:34,741 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-23 18:14:17,969 - discord_bot - ERROR - Ошибка: Member "прощаю" not found.
+2026-05-23 18:14:24,328 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!unmute прощаю"
+2026-05-23 18:14:29,038 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!mute <@649253523950927882> Ахуевший"
+2026-05-23 18:14:42,454 - discord_bot - INFO - 🧠 Запрос: наука...
+2026-05-23 18:15:11,492 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-23 18:15:22,186 - discord_bot - INFO - 🧠 Запрос: поподробнее...
+2026-05-23 18:16:10,271 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 10 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:16:20,282 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 20 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:16:30,287 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 30 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:16:40,294 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 40 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:16:50,304 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 50 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:17:00,308 - discord.gateway - WARNING - Shard ID None heartbeat blocked for more than 60 seconds.
+Loop thread traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 271, in <module>
+    bot.run(TOKEN)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 933, in run
+    asyncio.run(runner())
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 707, in run_until_complete
+    self.run_forever()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 678, in run_forever
+    self._run_once()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 2033, in _run_once
+    handle._run()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 107, in on_message
+    response = llm(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1931, in __call__
+    return self.create_completion(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1864, in create_completion
+    completion: Completion = next(completion_or_chunks)  # type: ignore
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 1349, in _create_completion
+    for token in self.generate(
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 933, in generate
+    self.eval(tokens)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\llama.py", line 661, in eval
+    self._ctx.decode(self._batch)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\llama_cpp\_internals.py", line 325, in decode
+    return_code = llama_cpp.llama_decode(
+
+2026-05-23 18:17:06,133 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 4d0058b5c58808757cee787a5b9e5bdf.
+2026-05-23 18:17:06,485 - discord_bot - INFO - ✅ Ответ отправлен
+2026-05-23 18:19:35,424 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-23 18:19:35,424 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-23 18:19:35,430 - discord.client - INFO - logging in using static token
+2026-05-23 18:19:37,273 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 7be106de116f215bc3bf0a0efc775d37).
+2026-05-23 18:19:39,280 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 18:19:39,280 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 18:19:39,281 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-23 18:19:39,283 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-23 18:19:39,283 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-23 18:19:53,006 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-23 18:21:33,911 - discord_bot - INFO - 🧠 Запрос: письки...
+2026-05-23 18:21:34,960 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "письки"
+2026-05-23 18:22:01,765 - discord_bot - ERROR - ❌ Ошибка: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-23 18:24:24,310 - discord_bot - INFO - 🧠 Запрос: ты как брат?...
+2026-05-23 18:24:42,869 - discord_bot - ERROR - Fallback тоже не сработал: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-23 18:24:43,259 - discord.client - ERROR - Ignoring exception in on_message
+Traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 158, in on_message
+    await message.reply(ai_answer)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 174, in on_message
+    await message.reply(ai_answer[:2000])
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 508, in _run_event
+    await coro(*args, **kwargs)
+  File "C:\Users\user\desktop\DiscordBot_Kursovaya\bot.py", line 179, in on_message
+    await message.reply(f"❌ Критическая ошибка. Попробуйте позже.")
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\message.py", line 1875, in reply
+    return await self.channel.send(content, reference=self, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\abc.py", line 1706, in send
+    data = await state.http.send_message(channel.id, params=params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 778, in request
+    raise HTTPException(response, data)
+discord.errors.HTTPException: 400 Bad Request (error code: 50035): Invalid Form Body
+In message_reference: Unknown message
+2026-05-23 18:25:11,521 - discord_bot - INFO - ✅ Ответ отправлен пользователю dexrum
+2026-05-23 18:33:42,603 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-23 18:33:42,604 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-23 18:33:42,608 - discord.client - INFO - logging in using static token
+2026-05-23 18:33:44,357 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 6ddeb453fb24ecd5c31e88d54c34b771).
+2026-05-23 18:33:46,364 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 18:33:46,365 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 18:33:46,366 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-23 18:33:46,367 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-23 18:33:46,368 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-23 18:33:56,124 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-23 18:34:00,537 - discord_bot - INFO - 🧠 Запрос от dexrum: письки...
+2026-05-23 18:34:16,944 - discord_bot - WARNING - 🗑️ Удалено: dexrum: "письки"
+2026-05-23 18:34:29,313 - discord_bot - WARNING - Не удалось ответить на сообщение 1507768583986483392, отправляю в канал
+2026-05-23 18:34:29,798 - discord_bot - INFO - ✅ Ответ отправлен dexrum
+2026-05-23 18:34:47,976 - discord_bot - INFO - 🧠 Запрос от shaddev: !clear 5...
+2026-05-23 18:34:57,269 - discord_bot - INFO - ✅ Ответ отправлен shaddev
+2026-05-23 18:35:01,326 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 5 сообщений
+2026-05-23 18:35:31,062 - discord_bot - INFO - 🧠 Запрос от shaddev: !clear_history...
+2026-05-23 18:35:39,152 - discord_bot - INFO - ✅ Ответ отправлен shaddev
+2026-05-23 18:35:39,938 - discord_bot - INFO - История очищена админом shaddev
+2026-05-23 18:35:57,379 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!clear_history"
+2026-05-23 18:35:59,429 - discord_bot - INFO - 🧠 Запрос от dexrum: помоги мне...
+2026-05-23 18:36:08,348 - discord_bot - INFO - ✅ Ответ отправлен dexrum
+2026-05-23 19:02:26,666 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 6ddeb453fb24ecd5c31e88d54c34b771.
+2026-05-23 19:12:41,654 - discord_bot - INFO - Бот завершил работу
+2026-05-23 19:12:50,321 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-23 19:12:50,322 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-23 19:12:50,329 - discord.client - INFO - logging in using static token
+2026-05-23 19:12:52,192 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 84fb51a2deb757f059669d56d793ef7a).
+2026-05-23 19:12:54,198 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 19:12:54,198 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 19:12:54,199 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-23 19:12:54,201 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-23 19:12:54,201 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-23 19:13:04,145 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-23 19:14:23,878 - discord_bot - INFO - 🎲 ROLL: shaddev выбросил 49 из 100
+2026-05-23 19:14:29,968 - discord_bot - INFO - 🎲 ROLL: shaddev выбросил 4 из 6
+2026-05-23 19:14:34,408 - discord_bot - INFO - ⚠️ WARN: shaddev выдал предупреждение dexrum - Нет причины
+2026-05-23 19:15:16,564 - discord_bot - INFO - ⚠️ WARN: shaddev выдал предупреждение dexrum - Плохо себя вел!
+2026-05-23 19:16:09,502 - discord_bot - INFO - 🗑️ CLEAR_WARNS: shaddev сбросил предупреждения dexrum
+2026-05-23 19:18:05,997 - discord_bot - INFO - 🪙 COINFLIP: shaddev выпал Орёл 🦅
+2026-05-23 19:18:24,528 - discord_bot - INFO - 📊 POLL: shaddev создал опрос в команды
+2026-05-23 19:22:13,395 - discord_bot - INFO - 🔔 REMIND: Напоминание для shaddev сработало
+2026-05-23 19:36:22,660 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 84fb51a2deb757f059669d56d793ef7a.
+2026-05-23 20:03:44,935 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 84fb51a2deb757f059669d56d793ef7a.
+2026-05-23 20:20:12,693 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2026-05-23 20:20:13,412 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-23 20:20:19,480 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 846180f50c480fcfd0f93bbdfa9f1265).
+2026-05-23 20:20:21,500 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 20:20:21,501 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 21:26:39,469 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2026-05-23 21:26:40,031 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-23 21:26:46,017 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2a92fb2000679242d4349299c75e5b54).
+2026-05-23 21:26:48,021 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-23 21:26:48,022 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-23 21:36:59,701 - discord_bot - INFO - Бот завершил работу
+2026-05-24 15:11:05,453 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-24 15:11:05,454 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-24 15:11:05,461 - discord.client - INFO - logging in using static token
+2026-05-24 15:11:07,184 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: dea7ce98f4ab6d2336fbbd34047b32b2).
+2026-05-24 15:11:09,200 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-24 15:11:09,200 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-24 15:11:09,201 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-24 15:11:09,206 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-24 15:11:09,207 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-24 15:11:23,026 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-24 15:12:07,604 - discord_bot - INFO - 📊 POLL: shaddev создал опрос в команды
+2026-05-24 15:12:09,182 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!poll "Я гавноед" "варик" "не варик""
+2026-05-24 15:12:24,493 - discord_bot - INFO - 📊 POLL: shaddev создал опрос в 🌐-flood-🌐
+2026-05-24 15:12:38,428 - discord_bot - INFO - 🎲 ROLL: shaddev выбросил 68 из 100
+2026-05-24 15:13:02,943 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:13:09,188 - discord_bot - ERROR - Ошибка команды: Command "warm" is not found
+2026-05-24 15:13:22,523 - discord_bot - INFO - ⚠️ WARN: .titmok выдал предупреждение dexrum - Нет причины
+2026-05-24 15:13:36,669 - discord_bot - INFO - ⚠️ WARN: .titmok выдал предупреждение dexrum - ешь яйца
+2026-05-24 15:13:43,120 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:13:49,272 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:13:56,997 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:14:20,214 - discord_bot - INFO - 🔇 MUTE: shaddev заглушил dexrum
+2026-05-24 15:14:21,713 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:14:25,072 - discord_bot - INFO - 🎲 ROLL: cerasuspuella выбросил 53 из 100
+2026-05-24 15:14:30,396 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:14:35,222 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:14:59,028 - discord_bot - INFO - 🔇 MUTE: shaddev заглушил dexrum
+2026-05-24 15:15:08,499 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:15:10,483 - discord_bot - ERROR - Ошибка команды: Command "umnute" is not found
+2026-05-24 15:15:42,038 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:16:00,275 - discord_bot - INFO - 🪙 COINFLIP: shaddev выпал Орёл 🦅
+2026-05-24 15:16:05,666 - discord_bot - ERROR - Ошибка команды: Command "minet" is not found
+2026-05-24 15:16:10,446 - discord_bot - INFO - 🪙 COINFLIP: shaddev выпал Орёл 🦅
+2026-05-24 15:16:18,626 - discord_bot - INFO - 🪙 COINFLIP: shaddev выпал Решка 💰
+2026-05-24 15:18:00,530 - discord_bot - INFO - 🔔 REMIND: Напоминание для shaddev сработало
+2026-05-24 15:18:02,682 - discord_bot - INFO - 🔇 MUTE: shaddev заглушил dexrum
+2026-05-24 15:18:12,239 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:18:23,982 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:19:30,134 - discord_bot - ERROR - Ошибка команды: Command "comonm" is not found
+2026-05-24 15:19:37,096 - discord_bot - ERROR - Ошибка команды: Command "comands" is not found
+2026-05-24 15:19:39,862 - discord_bot - ERROR - Ошибка команды: Command "comand" is not found
+2026-05-24 15:19:53,482 - discord_bot - ERROR - Ошибка команды: Command "fox" is not found
+2026-05-24 15:20:33,625 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:20:34,660 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:20:38,846 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:20:44,236 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:20:49,497 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:20:54,800 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:20:59,418 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:21:03,424 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:21:09,732 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 10 сообщений
+2026-05-24 15:21:20,011 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 8 сообщений
+2026-05-24 15:21:22,367 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!roll"
+2026-05-24 15:26:22,463 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:26:27,552 - discord_bot - ERROR - Ошибка команды: Converting to "int" failed for parameter "seconds".
+2026-05-24 15:26:37,055 - discord_bot - WARNING - 🗑️ Удалено: .titmok: "ку"
+2026-05-24 15:26:38,220 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:26:39,308 - discord_bot - WARNING - 🗑️ Удалено: .titmok: "ку"
+2026-05-24 15:26:40,566 - discord_bot - WARNING - 🗑️ Удалено: dexrum: "uhgugug"
+2026-05-24 15:27:00,301 - discord_bot - INFO - 🐢 SLOWMODE: shaddev установил 10 сек в 🌐-flood-🌐
+2026-05-24 15:27:04,141 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:27:14,535 - discord_bot - WARNING - 🗑️ Удалено: dexrum: "jklk"
+2026-05-24 15:27:30,645 - discord_bot - INFO - 🐢 SLOWMODE: shaddev установил 100 сек в 🌐-flood-🌐
+2026-05-24 15:27:32,378 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:27:47,049 - discord_bot - INFO - 🐢 SLOWMODE: shaddev установил 0 сек в 🌐-flood-🌐
+2026-05-24 15:27:50,620 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 15:28:02,674 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!slowmode <@649253523950927882>"
+2026-05-24 15:28:05,994 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!slowmode 10 <@649253523950927882>"
+2026-05-24 15:28:07,133 - discord_bot - WARNING - 🗑️ Удалено: .titmok: "ку"
+2026-05-24 15:28:09,738 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!slowmode 0"
+2026-05-24 15:28:12,394 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "s"
+2026-05-24 15:28:13,212 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!slowmode 100"
+2026-05-24 15:28:17,839 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!help"
+2026-05-24 15:28:55,210 - discord.gateway - INFO - Shard ID None has successfully RESUMED session dea7ce98f4ab6d2336fbbd34047b32b2.
+2026-05-24 16:06:29,501 - discord.gateway - INFO - Shard ID None has successfully RESUMED session dea7ce98f4ab6d2336fbbd34047b32b2.
+2026-05-24 16:18:46,781 - discord.gateway - INFO - Shard ID None has successfully RESUMED session dea7ce98f4ab6d2336fbbd34047b32b2.
+2026-05-24 17:32:12,048 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2026-05-24 17:32:12,649 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-24 17:32:18,895 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 3c6ed60265c198a64190b9aa182daee0).
+2026-05-24 17:32:20,920 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-24 17:32:20,921 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-24 18:16:51,007 - discord.client - ERROR - Attempting a reconnect in 1.08s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 934, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2026-05-24 18:16:52,620 - discord.client - ERROR - Attempting a reconnect in 2.73s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 934, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2026-05-24 18:16:55,371 - discord.client - ERROR - Attempting a reconnect in 4.35s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 934, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2026-05-24 18:16:59,740 - discord.client - ERROR - Attempting a reconnect in 2.26s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 934, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2026-05-24 18:17:02,015 - discord.client - ERROR - Attempting a reconnect in 23.62s
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\base_events.py", line 934, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 975, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\client.py", line 728, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\gateway.py", line 392, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\discord\http.py", line 571, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2026-05-24 18:17:26,134 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2026-05-24 18:17:32,007 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 793bc2c57897d2c7685b4dc6155febbe).
+2026-05-24 18:17:34,055 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-24 18:17:34,055 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-24 18:24:31,847 - discord_bot - INFO - Бот завершил работу
+2026-05-24 18:24:39,536 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-24 18:24:39,537 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-24 18:27:44,960 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-24 18:27:44,961 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-24 18:27:44,967 - discord.client - INFO - logging in using static token
+2026-05-24 18:27:46,356 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a9691890662f5ba4fb691dcb90da5dc2).
+2026-05-24 18:27:48,383 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-24 18:27:48,384 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-24 18:27:48,384 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-24 18:27:48,386 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-24 18:27:48,386 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-24 18:28:01,256 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-24 18:28:25,036 - discord_bot - INFO - 📚 HELP: shaddev запросил справку
+2026-05-24 18:28:28,122 - discord_bot - WARNING - 🗑️ Удалено: JuniperBot#6999: ""
+2026-05-24 18:28:37,768 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!help"
+2026-05-24 18:28:42,541 - discord_bot - INFO - 📚 HELP: shaddev запросил справку
+2026-05-24 18:29:30,579 - discord_bot - INFO - 📊 PING: 177 мс
+2026-05-24 18:30:14,587 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!ping"
+2026-05-24 18:30:17,265 - discord_bot - INFO - Тестовая команда от shaddev
+2026-05-24 19:16:25,676 - discord.gateway - INFO - Shard ID None has successfully RESUMED session a9691890662f5ba4fb691dcb90da5dc2.
+2026-05-24 20:02:41,706 - discord.gateway - INFO - Shard ID None has successfully RESUMED session a9691890662f5ba4fb691dcb90da5dc2.
+2026-05-24 20:40:44,682 - discord_bot - INFO - Бот завершил работу
+2026-05-25 08:18:50,915 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-25 08:18:50,916 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-25 08:18:50,923 - discord.client - INFO - logging in using static token
+2026-05-25 08:18:52,705 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8d7aaa847dbb2e504bdc8f297374915b).
+2026-05-25 08:18:54,718 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-25 08:18:54,719 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-25 08:18:54,719 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-25 08:18:54,722 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-25 08:18:54,722 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-25 08:19:11,892 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
+2026-05-25 08:19:27,727 - discord_bot - INFO - 🧠 Запрос от shaddev: Привет, бот! Ты работаешь?...
+2026-05-25 08:19:53,443 - discord_bot - INFO - ✅ Ответ отправлен shaddev за 25.36 сек
+2026-05-25 08:20:04,079 - discord_bot - INFO - 🧠 Запрос от shaddev: Какие команды ты можешь выполнять?...
+2026-05-25 08:20:23,137 - discord_bot - INFO - ✅ Ответ отправлен shaddev за 18.47 сек
+2026-05-25 08:20:37,975 - discord_bot - INFO - 📚 HELP: shaddev запросил справку
+2026-05-25 08:20:50,081 - discord_bot - ERROR - Ошибка команды: Converting to "int" failed for parameter "amount".
+2026-05-25 08:20:56,806 - discord_bot - INFO - 🧹 CLEAR: shaddev очистил 46 сообщений
+2026-05-25 08:20:59,969 - discord_bot - INFO - 📚 HELP: shaddev запросил справку
+2026-05-25 08:21:40,495 - discord_bot - INFO - 🔇 MUTE: shaddev заглушил dexrum
+2026-05-25 08:22:01,118 - discord_bot - INFO - ⚠️ WARN: shaddev выдал предупреждение dexrum - Нет причины
+2026-05-25 08:22:11,385 - discord_bot - INFO - ⚠️ WARN: shaddev выдал предупреждение dexrum - Плохо себя вел
+2026-05-25 08:22:34,102 - discord_bot - ERROR - Ошибка команды: Command "warn_clear" is not found
+2026-05-25 08:22:56,118 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!help warning"
+2026-05-25 08:23:09,640 - discord_bot - INFO - 🗑️ CLEAR_WARNS: shaddev сбросил предупреждения dexrum
+2026-05-25 08:24:08,877 - discord_bot - INFO - 📊 POLL: shaddev создал опрос в команды
+2026-05-25 08:24:35,660 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!poll Опрос "Первый вариант" "Второй вариант" "Третий вариант""
+2026-05-25 08:24:41,551 - discord_bot - INFO - 📊 POLL: shaddev создал опрос в команды
+2026-05-25 08:24:49,276 - discord_bot - ERROR - Ошибка команды: Command "кщдд" is not found
+2026-05-25 08:24:52,150 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!кщдд"
+2026-05-25 08:24:58,296 - discord_bot - INFO - 🎲 ROLL: shaddev выбросил 76 из 100
+2026-05-25 08:25:01,367 - discord_bot - INFO - 🪙 COINFLIP: shaddev выпал Орёл 🦅
+2026-05-25 08:25:39,456 - discord_bot - ERROR - Ошибка команды: Command "reminds" is not found
+2026-05-25 08:26:10,995 - discord_bot - WARNING - 🗑️ Удалено: shaddev: "!reminds"
+2026-05-25 08:26:33,301 - discord_bot - INFO - 📊 PING: 207 мс
+2026-05-25 08:26:45,301 - discord_bot - INFO - Тестовая команда от shaddev
+2026-05-25 08:27:03,742 - discord_bot - INFO - 🔔 REMIND: Напоминание для shaddev сработало
+2026-05-25 08:27:06,844 - discord_bot - INFO - 🧠 Запрос от shaddev: Напиши небольшое эссе на тему "Как я провел лето"...
+2026-05-25 08:30:12,250 - discord_bot - INFO - ✅ Ответ отправлен shaddev за 185.06 сек
+2026-05-25 08:31:02,028 - discord_bot - INFO - 🧠 Запрос от shaddev: Спасибо большое!...
+2026-05-25 08:31:47,824 - discord_bot - INFO - ✅ Ответ отправлен shaddev за 45.47 сек
+2026-05-25 08:32:41,364 - discord_bot - INFO - Бот завершил работу
+2026-05-25 12:06:09,923 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2026-05-25 12:06:09,924 - discord.client - WARNING - davey is not installed, voice will NOT be supported
+2026-05-25 12:06:09,931 - discord.client - INFO - logging in using static token
+2026-05-25 12:06:11,867 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 83dd16cf6520b60f4485ce648d83254f).
+2026-05-25 12:06:13,889 - discord_bot - INFO - ✅ Бот Kursovaya-bot#3918 запущен!
+2026-05-25 12:06:13,912 - discord_bot - INFO - 📡 AI канал: 1503837180634730607
+2026-05-25 12:06:13,912 - discord_bot - INFO - 🔄 Загрузка модели в фоновом режиме...
+2026-05-25 12:06:13,915 - discord_bot - INFO - 🧠 Загрузка модели из: C:\Users\user\desktop\DiscordBot_Kursovaya\models\saiga_llama3_8b-q4_k_m.gguf
+2026-05-25 12:06:13,915 - discord_bot - INFO - ⏳ Это может занять 2-3 минуты...
+2026-05-25 12:06:36,947 - discord_bot - INFO - ✅ Saiga-Llama-3-8B успешно загружена!
